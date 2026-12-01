@@ -1,0 +1,28 @@
+-- TEST BEGIN
+== VIF0 ==
+WARNING: DMA transfer MADR did not increase as expected: 00000000
+ERROR: DMA transfer timed out.
+NOP (I):
+  Status after transfer - MASK: aaaaaaaa, STAT: 03000c02
+MARK (I):
+  Status after transfer - MASK: cccccccc, STAT: 00000840
+WARNING: DMA transfer MADR did not increase as expected: 00000010
+ERROR: DMA transfer timed out.
+STMASK (I):
+  Status after transfer - MASK: ffffffff, STAT: 02000c42
+
+== VIF1 ==
+WARNING: DMA transfer MADR did not increase as expected: 00000000
+ERROR: DMA transfer timed out.
+NOP (I):
+  Status after transfer - MASK: aaaaaaaa, STAT: 03000c02
+WARNING: DMA transfer MADR did not increase as expected: 00000000
+ERROR: DMA transfer timed out.
+MARK (I):
+  Status after transfer - MASK: aaaaaaaa, STAT: 00000000
+WARNING: DMA transfer MADR did not increase as expected: 00000000
+ERROR: DMA transfer timed out.
+STMASK (I):
+  Status after transfer - MASK: aaaaaaaa, STAT: 00000000
+
+-- TEST END
